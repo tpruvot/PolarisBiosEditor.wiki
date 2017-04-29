@@ -1,0 +1,1 @@
+The timing box is empty. Sapphire nitro rx 480 4gb Elpida. This is not a dual bios card. Here is the bios if anyone wants to hex it. http://ge.tt/1As1vsj2
